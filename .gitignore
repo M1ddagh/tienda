@@ -1,0 +1,87 @@
+# ==========================================
+# Archivos de Python y caché
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================================
+# Configuración específica de Django
+# ==========================================
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Carpetas de archivos subidos por usuarios (Media) y estáticos recopilados
+media/
+staticfiles/
+
+# Opcional: Descomenta 'static/' si solo usas collectstatic en producción
+# static/
+
+# ==========================================
+# Variables de Entorno y Seguridad (¡CRÍTICO!)
+# ==========================================
+.env
+.env.*
+secrets.json
+
+# Permitir explícitamente la plantilla de ejemplo si la creas
+!.env.example
+
+# ==========================================
+# Entornos Virtuales
+# ==========================================
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# ==========================================
+# Editores de código e IDEs (VS Code, PyCharm, etc)
+# ==========================================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Pruebas y Cobertura de código (Testing)
+# ==========================================
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+.hypothesis/
